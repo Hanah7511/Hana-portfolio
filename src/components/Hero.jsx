@@ -104,7 +104,7 @@ export default function Hero() {
               className="mt-10 text-slate-400 text-xl leading-relaxed max-w-2xl"
             >
               I design and build production-grade AI systems — multi-agent
-              LangGraph workflows, causal ML pipelines, RAG systems, and
+              LangGraph workflows, LLM guardrails, RAG systems, and
               MLOps infrastructure. I care about AI that doesn't just work
               in notebooks but reasons, adapts, and ships to production.
             </motion.p>

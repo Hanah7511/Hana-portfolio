@@ -14,8 +14,8 @@ const highlights = [
     accent: "#a855f7",
   },
   {
-    title: "Causal ML",
-    description: "DoWhy DAGs, EconML meta-learners, uplift modelling, CATE estimation.",
+    title: "LLM Safety & Guardrails",
+    description: "Prompt-injection defence, PII redaction, output validation, policy engines.",
     accent: "#06b6d4",
   },
   {
@@ -61,7 +61,7 @@ export default function About() {
             <p className="text-slate-400 text-lg leading-relaxed mb-10">
               I'm <span className="text-white font-semibold">Hana Al Haris</span> — an
               AI/ML Engineer from Bangalore · Abu Dhabi. I specialise in multi-agent
-              systems, causal ML, and production-grade MLOps. I hold a B.Tech in CS
+              systems, LLM guardrails, and production-grade MLOps. I hold a B.Tech in CS
               (AI & ML) from JAIN University and build enterprise AI from the ground up.
             </p>
 

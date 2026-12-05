@@ -10,7 +10,7 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { value: '4', label: 'Projects' },
+  { value: '3', label: 'Projects' },
   { value: '15+', label: 'Technologies' },
   { value: '2', label: 'Internships' },
 ];
@@ -18,59 +18,37 @@ export const stats = [
 export const projects = [
   {
     id: 1,
-    name: 'Financial Risk Intelligence Platform',
-    featured: true,
-    github: 'https://github.com/Hanah7511/finrisk-intelligence-platform',
+    name: 'FinRisk — AML Detection Engine',
+    category: 'Financial Crime ML',
+    github: 'https://github.com/Hanah7511/finrisk-intelligence-platform/tree/main/finrisk_detection_engine',
     description:
-      'Enterprise-grade umbrella platform for AML detection and financial crime investigation with two integrated sub-systems.',
-    subsystems: [
-      {
-        name: 'finrisk_detection_engine',
-        emoji: '⚙',
-        color: 'text-[#38bdf8]',
-        borderColor: 'border-[#38bdf8]/20',
-        github: 'https://github.com/Hanah7511/finrisk-intelligence-platform/tree/main/finrisk_detection_engine',
-        description:
-          'Multi-layer AML detection pipeline — rule-based engine, statistical anomaly detection (Z-score, IQR, MAD), ensemble ML (Isolation Forest, XGBoost, RF), GraphSAGE GNN fraud ring detection, risk fusion engine, real-time FastAPI scoring API with MLflow and Docker.',
-      },
-      {
-        name: 'finintel_sentinel_ai',
-        emoji: '🤖',
-        color: 'text-[#a78bfa]',
-        borderColor: 'border-[#a78bfa]/20',
-        github: 'https://github.com/Hanah7511/finrisk-intelligence-platform/tree/main/finintel_sentinel_ai',
-        description:
-          'LangGraph multi-agent investigation system (investigation agent, compliance agent, summarization agent) over RAG pipeline with FAISS and ChromaDB, regulatory reasoning over FATF and FinCEN documents, confidence scoring, SAR report generation.',
-      },
-    ],
+      'Multi-layer AML detection pipeline — rule-based engine, statistical anomaly detection (Z-score, IQR, MAD), ensemble ML (Isolation Forest, XGBoost, RF), GraphSAGE GNN fraud ring detection, risk fusion engine, real-time FastAPI scoring API with MLflow and Docker.',
     pipeline: [
       'SQL Ingest', 'Validate', 'Preprocess', 'Features',
-      'Rules', 'Stat ML', 'XGBoost', 'GNN', 'Fusion', 'Alert', 'SAR Report',
+      'Rules', 'Stat ML', 'XGBoost', 'GNN', 'Fusion', 'Alert',
     ],
     tech: [
       'Python', 'XGBoost', 'PyTorch', 'GraphSAGE', 'NetworkX',
-      'LangChain', 'LangGraph', 'OpenAI API', 'FAISS', 'ChromaDB',
-      'FastAPI', 'MLflow', 'Docker', 'GitHub Actions', 'SQL Server',
+      'Scikit-learn', 'FastAPI', 'MLflow', 'Docker', 'GitHub Actions', 'SQL Server',
     ],
   },
   {
     id: 2,
+    name: 'FinIntel — Sentinel AI',
+    category: 'Agentic AI',
+    github: 'https://github.com/Hanah7511/finrisk-intelligence-platform/tree/main/finintel_sentinel_ai',
+    description:
+      'LangGraph multi-agent investigation system (investigation agent, compliance agent, summarization agent) over a RAG pipeline with FAISS and ChromaDB, regulatory reasoning over FATF and FinCEN documents, confidence scoring, and SAR report generation.',
+    tech: ['Python', 'LangChain', 'LangGraph', 'OpenAI API', 'FAISS', 'ChromaDB', 'FastAPI', 'Docker'],
+  },
+  {
+    id: 3,
     name: 'FinGuard — LLM Guardrails Gateway',
     category: 'LLM Safety',
     github: 'https://github.com/Hanah7511/finguard-llm-guardrails-gateway',
     description:
       'Production AI safety middleware between users and LLMs. Input guardrails block prompt injection, jailbreaks, and financial PII via Microsoft Presidio. Output guardrails enforce Pydantic schema validation and RAG grounding checks. YAML-driven policy engine for compliance rules.',
     tech: ['Python', 'FastAPI', 'LangChain', 'Microsoft Presidio', 'Pydantic', 'PyYAML', 'Docker', 'GitHub Actions'],
-  },
-  {
-    id: 3,
-    name: 'Customer Engagement & Retention Analytics',
-    category: 'Causal ML',
-    badge: 'Causal Inference Layer',
-    github: 'https://github.com/Hanah7511/churn-causal-intelligence',
-    description:
-      'Behavioral churn intelligence for ECB stakeholder. Engineered 5 novel KPIs, applied causal inference using DoWhy DAG construction and backdoor criterion, estimated Conditional Average Treatment Effects using EconML T-Learner and S-Learner meta-learners for uplift modelling.',
-    tech: ['Python', 'DoWhy', 'EconML', 'Scikit-learn', 'Streamlit', 'Plotly', 'Pandas', 'SQL'],
   },
 ];
 
@@ -122,16 +100,6 @@ export const skills = [
       { name: "FAISS", level: 88 },
       { name: "ChromaDB", level: 85 },
       { name: "Sentence Transformers", level: 82 },
-    ],
-  },
-
-  {
-    category: "Causal AI",
-    items: [
-      { name: "DoWhy", level: 80 },
-      { name: "EconML", level: 78 },
-      { name: "DAGs / Do-calculus", level: 82 },
-      { name: "A/B Testing", level: 85 },
     ],
   },
 ];
